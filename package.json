@@ -1,0 +1,17 @@
+{
+  "name": "e-antsena",
+  "private": true,
+  "workspaces": [
+    "web",
+    "mobile",
+    "shared"
+  ],
+  "scripts": {
+    "dev:web": "npm run dev -w web",
+    "dev:mobile": "npm run dev -w mobile",
+    "build": "npm run build -w web && npm run build -w mobile"
+  },
+  "devDependencies": {
+    "supabase": "^3.7.0"
+  }
+}
