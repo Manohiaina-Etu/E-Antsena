@@ -22,6 +22,16 @@ export const referentielService = {
     return charger(requete)
   },
 
+  async commune(id: number): Promise<Commune | null> {
+    const { data, error } = await supabase
+      .from('communes')
+      .select('id, nom, region_id')
+      .eq('id', id)
+      .maybeSingle()
+    if (error) throw new Error(error.message)
+    return data
+  },
+
   categories(): Promise<Categorie[]> {
     return charger(supabase.from('categories').select('id, nom').order('nom'))
   },
