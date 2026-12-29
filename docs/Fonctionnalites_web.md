@@ -42,7 +42,7 @@ Application Vue 3 + TypeScript (`web/`), réservée aux rôles `admin` et `moder
 - Détail d'une annonce : photos, description, profil du vendeur, historique des signalements, téléphone du vendeur (même masqué au public).
 - Actions :
   - **Retirer** : passe le statut à `retiree` (après confirmation).
-  - **Réactiver** : repasse à `active`.
+  - **Réactiver** : repasse à `active`. Si l'annonce a expiré, demander confirmation et prolonger sa visibilité de 14 jours.
 - Règle : le vendeur ne peut plus toucher à une annonce retirée.
 - Terminé quand : une annonce retirée disparaît de l'application mobile, et le vendeur ne peut plus la modifier.
 
